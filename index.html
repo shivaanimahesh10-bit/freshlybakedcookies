@@ -3,40 +3,62 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Freshly Baked Cookies</title>
+  <title>CRUNCH By Aira</title>
+
   <style>
     body {
-      font-family: Arial, sans-serif;
+      font-family: 'Poppins', sans-serif;
       margin: 0;
-      padding: 0;
-      background: #fffaf5;
-      color: #333;
+      background: #fffdf3;
+      color: #444;
     }
+
     header {
-      background: #ff7043;
+      background: #ffe88a;
+      text-align: center;
+      padding: 2.5rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
       color: white;
-      text-align: center;
-      padding: 1.5rem;
+      font-weight: 800;
+      letter-spacing: 2px;
     }
+
+    header p {
+      margin: 5px 0 0;
+      color: white;
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
     nav {
-      background: #ffab91;
-      padding: 0.8rem;
+      background: #fff3b0;
       text-align: center;
+      padding: 12px;
     }
+
     nav a {
       margin: 0 15px;
       text-decoration: none;
-      color: #333;
-      font-weight: bold;
+      color: #555;
+      font-weight: 600;
     }
+
     .hero {
       text-align: center;
       padding: 3rem 1rem;
-      background: #ffe0b2;
+      background: #fff7c7;
     }
+
     .hero h1 {
-      font-size: 2.5rem;
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+      color: #555;
     }
+
     .menu {
       display: flex;
       flex-wrap: wrap;
@@ -44,143 +66,158 @@
       gap: 20px;
       padding: 2rem;
     }
+
     .card {
-      background: white;
+      background: #ffffff;
       padding: 1rem;
-      border-radius: 12px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
       width: 260px;
       text-align: center;
     }
+
     .card img {
       width: 100%;
-      border-radius: 10px;
+      border-radius: 12px;
     }
+
     .price {
-      font-size: 1rem;
       margin: 5px 0;
+      font-size: 0.95rem;
     }
-    .btn {
-      background: #ff7043;
-      color: white;
-      padding: 10px 15px;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
-      font-size: 1rem;
-      margin-top: 10px;
-    }
-    footer {
-      text-align: center;
-      padding: 1rem;
-      background: #ffab91;
-      margin-top: 2rem;
-    }
+
     select {
       margin: 10px;
       padding: 6px;
-      border-radius: 6px;
+      border-radius: 8px;
+      border: 1px solid #eee;
+    }
+
+    .btn {
+      background: #ffe066;
+      color: #444;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #ffd43b;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #fff3b0;
     }
   </style>
 </head>
+
 <body>
 
-  <header>
-    <h1>🍪 Freshly Baked Cookies 🍪</h1>
-    <p>Delicious homemade cookies, baked with love!</p>
-  </header>
+<header>
+  <h1>CRUNCH</h1>
+  <p>BY AIRA</p>
+</header>
 
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#menu">Menu</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<nav>
+  <a href="#home">Home</a>
+  <a href="#menu">Menu</a>
+  <a href="#contact">Contact</a>
+</nav>
 
-  <section id="home" class="hero">
-    <h1>Welcome to Freshly Baked Cookies!</h1>
-    <p>Crunchy, chewy, soft and always fresh ❤️</p>
-  </section>
+<section id="home" class="hero">
+  <h1>Welcome to CRUNCH </h1>
+  <p>Soft. Gooey. Irresistible.</p>
+</section>
 
-  <section id="menu">
-    <h2 style="text-align:center; margin-top:20px;">Our Menu</h2>
-    <div class="menu">
+<section id="menu">
+  <h2 style="text-align:center;">Our Menu</h2>
 
-      <!-- Classic Chocolate Chip -->
-      <div class="card">
-        <img src="https://img.buzzfeed.com/thumbnailer-prod-us-east-1/video-api/assets/62298.jpg" alt="Classic Chocolate Chip Cookies">
-        <h3>Classic Chocolate Chip Cookies</h3>
-        <p class="price">₹35 (1 cookie)</p>
-        <p class="price">₹99 (3 cookies)</p>
-        <p class="price">₹180 (6 cookies)</p>
-       
+  <div class="menu">
 
-        <select id="chipQty">
-          <option value="1 cookie (₹35)">1 Cookie</option>
-          <option value="3 cookies (₹99)">3 Cookies</option>
-          <option value="6 cookies (₹180)">6 Cookies</option>
-         
-        </select>
+    <div class="card">
+      <img src="https://img.buzzfeed.com/thumbnailer-prod-us-east-1/video-api/assets/62298.jpg">
+      <h3>Classic Chocolate Chip</h3>
+      <p class="price">₹35 (1)</p>
+      <p class="price">₹99 (3)</p>
+      <p class="price">₹180 (6)</p>
 
-        <button class="btn" onclick="orderNow('Classic Chocolate Chip Cookies','chipQty')">Order Now</button>
-      </div>
+      <select id="chipQty">
+        <option value="1 cookie (₹35)">1 Cookie</option>
+        <option value="3 cookies (₹99)">3 Cookies</option>
+        <option value="6 cookies (₹180)">6 Cookies</option>
+      </select>
 
-      <!-- Choco Cookies -->
-      <div class="card">
-        <img src="https://sugargeekshow.com/wp-content/uploads/2021/12/double_chocolate_chip_cookies-3-1.jpg" alt="Choco Cookies">
-        <h3>Choco Cookies</h3>
-        <p class="price">₹35 (1 cookie)</p>
-        <p class="price">₹99 (3 cookies)</p>
-        <p class="price">₹180 (6 cookies)</p>
-       
-
-        <select id="chocoQty">
-          <option value="1 cookie (₹35)">1 Cookie</option>
-          <option value="3 cookies (₹99)">3 Cookies</option>
-          <option value="6 cookies (₹180)">6 Cookies</option>
-     
-        </select>
-
-        <button class="btn" onclick="orderNow('Choco Cookies','chocoQty')">Order Now</button>
-      </div>
-
-      <!-- Red Velvet Cookies -->
-      <div class="card">
-        <img src="https://bakingamoment.com/wp-content/uploads/2023/12/IMG_0082-red-velvet-chocolate-chip-cookies.jpg" alt="Red Velvet Cookies">
-        <h3>Red Velvet Cookies</h3>
-        <p class="price">₹50 (1 cookie)</p>
-        <p class="price">₹100 (3 cookies)</p>
-        <p class="price">₹250 (6 cookies)</p>
-     
-
-        <select id="velvetQty">
-          <option value="1 cookie (₹50)">1 Cookie</option>
-          <option value="3 cookies (₹100)">3 Cookies</option>
-          <option value="6 cookies (₹250)">6 Cookies</option>
-       
-        </select>
-
-        <button class="btn" onclick="orderNow('Red Velvet Cookies','velvetQty')">Order Now</button>
-      </div>
-
+      <button class="btn" onclick="orderNow('Classic Chocolate Chip','chipQty')">Order</button>
     </div>
-  </section>
 
-  <section id="contact" style="text-align:center; padding:2rem;">
-    <h2>Contact & Order</h2>
-    <p>Message us on WhatsApp to place your order!</p>
-    <button class="btn" onclick="window.open('https://wa.me/918778236688?text=Hi! I want to order cookies 🍪')">📲 WhatsApp Us</button>
-  </section>
+    <div class="card">
+      <img src="https://sugargeekshow.com/wp-content/uploads/2021/12/double_chocolate_chip_cookies-3-1.jpg">
+      <h3>Choco Cookies</h3>
+      <p class="price">₹35 (1)</p>
+      <p class="price">₹99 (3)</p>
+      <p class="price">₹180 (6)</p>
 
-  <footer>
-    <p>© 2025 Freshly Baked Cookies. All rights reserved.</p>
-  </footer>
+      <select id="chocoQty">
+        <option value="1 cookie (₹35)">1 Cookie</option>
+        <option value="3 cookies (₹99)">3 Cookies</option>
+        <option value="6 cookies (₹180)">6 Cookies</option>
+      </select>
 
-  <script>
-    function orderNow(item, qtyId) {
-      let qty = document.getElementById(qtyId).value;
-      window.open(`https://wa.me/918778236688?text=Hi! I want to order ${qty} of ${item} 🍪`);
-    }
-  </script>
+      <button class="btn" onclick="orderNow('Choco Cookies','chocoQty')">Order</button>
+    </div>
+
+    <div class="card">
+      <img src="https://bakingamoment.com/wp-content/uploads/2023/12/IMG_0082-red-velvet-chocolate-chip-cookies.jpg">
+      <h3>Red Velvet</h3>
+      <p class="price">₹50 (1)</p>
+      <p class="price">₹100 (3)</p>
+      <p class="price">₹250 (6)</p>
+
+      <select id="velvetQty">
+        <option value="1 cookie (₹50)">1 Cookie</option>
+        <option value="3 cookies (₹100)">3 Cookies</option>
+        <option value="6 cookies (₹250)">6 Cookies</option>
+      </select>
+
+      <button class="btn" onclick="orderNow('Red Velvet','velvetQty')">Order</button>
+    </div>
+
+    <div class="card">
+      <img src="https://grannys-batch.com/cdn/shop/files/rn-image_picker_lib_temp_62da462d-dd4f-443f-b2ad-3c705b240063.jpg?v=1764179221">
+      <h3>Scoopable Cookie Tin</h3>
+      <p class="price">₹659</p>
+
+      <select id="tinQty">
+        <option value="1 Scoopable Cookie Tin (₹659)">1 Tin</option>
+      </select>
+
+      <button class="btn" onclick="orderNow('Scoopable Cookie Tin','tinQty')">Order</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" style="text-align:center; padding:2rem;">
+  <h2>Order Now</h2>
+  <button class="btn" onclick="window.open('https://wa.me/918778236688?text=Hi! I want to order from CRUNCH By Aira')">
+    WhatsApp
+  </button>
+</section>
+
+<footer>
+  <p>© 2025 CRUNCH By Aira</p>
+</footer>
+
+<script>
+  function orderNow(item, qtyId) {
+    let qty = document.getElementById(qtyId).value;
+    window.open(`https://wa.me/918778236688?text=Hi! I want to order ${qty} of ${item}`);
+  }
+</script>
 
 </body>
 </html>
